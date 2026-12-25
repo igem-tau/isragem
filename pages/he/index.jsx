@@ -1,4 +1,5 @@
 import Header from "@/components/Header";
+import Study from "@/components/Study";
 import Hero from "@/components/Hero";
 import Head from "next/head";
 import styles from "@/styles/Home.module.css";
@@ -144,6 +145,7 @@ export default function Home() {
         <link rel='icon' href='/favicon.ico' />
       </Head>
       <Navigation
+        studyText='מרכז הלמידה'
         homeText='דף הבית'
         competitionStepsText='שלבי התחרות'
         tutorialsText='סרטוני הדרכה'
@@ -170,6 +172,7 @@ export default function Home() {
           steps={competitionSteps}
           direction={direction}
         />
+        <Study />
         <Tutorials
           title='חומרי עזר ודוגמאות'
           videos={tutorialData.tutorialVideos}

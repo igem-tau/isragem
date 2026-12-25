@@ -9,6 +9,7 @@ export default function Navigation({
   tutorialsText,
   subscriptionText,
   overviewText,
+  studyText,
 }) {
   return (
     <nav className={styles.navigation} id='navigation'>
@@ -32,6 +33,9 @@ export default function Navigation({
         </a>
         <a href='#tutorials'>
           <h2>{tutorialsText}</h2>
+        </a>
+        <a href='#study'>
+          <h2>{studyText}</h2>
         </a>
         <a href='#subscription'>
           <h2>{subscriptionText}</h2>

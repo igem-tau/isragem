@@ -1,0 +1,31 @@
+.site-lesson-bar,
+.site-lesson-links {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .8rem 1.4rem;
+  padding: .9rem clamp(1rem, 5vw, 5rem);
+  color: #14153d;
+  font: 700 1rem/1.5 Arial, sans-serif;
+}
+.site-lesson-bar {
+  justify-content: space-between;
+  background: #e3f3f2;
+  border-block-end: 1px solid #c7dfe1;
+  min-height: 76px;
+}
+.site-lesson-bar img { display: block; width: clamp(112px, 16vw, 175px); height: auto; }
+.site-lesson-bar [role="navigation"] { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; }
+.site-lesson-links { background: #f7fbfb; border-block-end: 1px solid #c7dfe1; }
+.site-lesson-bar a, .site-lesson-links a { color: inherit; text-decoration: none; }
+.site-lesson-links a { color: #582377; }
+.site-lesson-bar a:hover, .site-lesson-links a:hover { text-decoration: underline; }
+.site-lesson-bar a:focus-visible, .site-lesson-links a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+
+html[lang="he"] body, html[lang="he"] button, html[lang="he"] input,
+html[lang="he"] textarea, html[lang="he"] select, html[lang="he"] h1,
+html[lang="he"] h2, html[lang="he"] h3, html[lang="he"] p,
+html[lang="he"] .site-lesson-bar, html[lang="he"] .site-lesson-links {
+  font-family: Heebo, Arial, sans-serif !important;
+}

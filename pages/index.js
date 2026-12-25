@@ -1,3 +1,5 @@
-import Home from "@/pages/he";
+export { default } from "@/pages/field-notes";
 
-export default Home;
+export function getServerSideProps({ query }) {
+  return { props: { hebrew: query.lang !== "en" } };
+}
