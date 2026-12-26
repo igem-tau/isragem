@@ -1,16 +1,17 @@
 ﻿import Head from "next/head";
 import Study from "@/components/Study";
 import FieldLayout from "@/components/FieldLayout";
+import { resolveLanguage, siteCopy } from "@/components/siteLanguage";
 
 export function getServerSideProps({ query }) {
-  return { props: { en: query.lang === "en" } };
+  return { props: { language: resolveLanguage(query.lang, "he") } };
 }
 
-export default function StudyPage({ en }) {
+export default function StudyPage({ language }) {
   return (
-    <FieldLayout english={en} languageHref={en ? "/study" : "/study?lang=en"}>
-      <Head><title>{en ? "Study center | IsraGem" : "מרכז הלמידה | IsraGem"}</title></Head>
-      <main id="main"><Study english={en} /></main>
+    <FieldLayout language={language}>
+      <Head><title>{siteCopy[language].study} | IsraGem</title></Head>
+      <main id="main"><Study language={language} /></main>
     </FieldLayout>
   );
 }

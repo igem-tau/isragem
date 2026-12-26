@@ -1,26 +1,32 @@
-import Head from "next/head";
+﻿import Head from "next/head";
+import LanguageSwitcher from "./LanguageSwitcher";
+import { languageUrl, siteCopy } from "./siteLanguage";
 import s from "@/styles/FieldNotes.module.css";
 
-export default function FieldLayout({ english = true, languageHref, children }) {
-  const home = english ? "/field-notes" : "/field-notes?lang=he";
-  const study = english ? "/study?lang=en" : "/study";
+export default function FieldLayout({ english = true, language: selectedLanguage, children }) {
+  const language = selectedLanguage || (english ? "en" : "he");
+  const home = languageUrl("/field-notes", language);
+  const study = languageUrl("/study", language);
+  const copy = siteCopy[language];
   return (
-    <div className={s.page} lang={english ? "en" : "he"} dir={english ? "ltr" : "rtl"}>
+    <div className={s.page} lang={language} dir={language === "en" ? "ltr" : "rtl"}>
       <Head>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Heebo:wght@400;500;600;700;800;900&display=swap" />
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Heebo:wght@400;500;600;700;800;900&family=Cairo:wght@400;500;600;700;800;900&display=swap" />
+        <link rel="stylesheet" href="/language-switcher.css" />
       </Head>
       <header className={s.header}>
         <a className={s.brand} href={home}><img src="/isragem-logo-transparent.png" alt="IsraGem" /></a>
-        <nav aria-label={english ? "Main navigation" : "ניווט ראשי"}>
-          <a href={home + "#competition"}>{english ? "The competition" : "התחרות"}</a>
-          <a href={study}>{english ? "Study center" : "מרכז הלמידה"}</a>
-          {languageHref && <a href={languageHref} lang={english ? "he" : "en"}>{english ? "עברית" : "English"}</a>}
+        <nav aria-label={copy.navigation}>
+          <a href={home + "#competition"}>{copy.competition}</a>
+          <a href={study}>{copy.study}</a>
+          <a href={home + "#videos"}>{copy.videos}</a>
+          <LanguageSwitcher language={language} />
         </nav>
       </header>
       {children}
       <footer className={s.footer}>
         <a href={home}><img className={s.footerLogo} src="/isragem-logo-transparent.png" alt="IsraGem" /></a>
-        <a href="#main">{english ? "Back to top ↑" : "חזרה לראש העמוד ↑"}</a>
+        <a href="#main">{copy.top}</a>
       </footer>
     </div>
   );

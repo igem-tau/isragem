@@ -1,0 +1,27 @@
+﻿.site-language-switcher {
+  display: inline-flex !important;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 6px;
+  margin: 0 !important;
+  color: #14153d;
+  font: 600 15px/1.4 Arial, sans-serif;
+  white-space: nowrap;
+}
+.site-language-switcher > span { display: flex; align-items: center; }
+.site-language-switcher svg { display: block; width: 19px; height: 19px; flex: none; }
+.site-language-switcher select {
+  appearance: auto;
+  width: auto;
+  max-width: 125px;
+  min-height: 36px;
+  margin: 0 !important;
+  padding: 4px 6px;
+  border: 1px solid #b6cfcd;
+  border-radius: 5px;
+  background: #f7fbfb;
+  color: #14153d;
+  font: inherit;
+  cursor: pointer;
+}
+.site-language-switcher select:focus-visible { outline: 2px solid #582377; outline-offset: 3px; }

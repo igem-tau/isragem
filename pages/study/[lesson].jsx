@@ -1,6 +1,7 @@
 ﻿import { readFile } from "fs/promises";
 import path from "path";
 import { lessons } from "@/components/Study";
+import { resolveLanguage } from "@/components/siteLanguage";
 import { renderLessonDocument } from "@/components/Study/lessonDocument";
 
 export async function getServerSideProps({ params, query, res }) {
@@ -9,12 +10,11 @@ export async function getServerSideProps({ params, query, res }) {
     return { notFound: true };
   }
 
-  const english = query.lang === "en";
-  const language = english ? "en" : "he";
+  const language = resolveLanguage(query.lang, "he");
   const file = path.join(process.cwd(), "public", "lessons", `lesson-${number}-${language}.html`);
   const source = await readFile(file, "utf8");
   res.setHeader("Content-Type", "text/html; charset=utf-8");
-  res.end(renderLessonDocument(source, number, lessons.length, english));
+  res.end(renderLessonDocument(source, number, lessons.length, language));
   return { props: {} };
 }
 

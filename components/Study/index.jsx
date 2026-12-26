@@ -1,29 +1,33 @@
+import { languageUrl } from "@/components/siteLanguage";
 import styles from "./Study.module.css";
 
 export const lessons = [
-  ["מהי הנדסה תוך־תאית?", "What is intracellular engineering?"],
-  ["איך תא מייצר חלבון?", "How does a cell make a protein?"],
-  ["איך חלבון עוזר לנו לראות שינוי?", "How can a protein help us see a change?"],
-  ["מתי תא משתמש בגן?", "When does a cell use a gene?"],
-  ["מתי נרצה לקבל התראה?", "When would we want an alert?"],
-  ["מה המספרים באמת אומרים?", "What do the numbers really mean?"],
-  ["על מה אפשר לסמוך?", "What can we trust?"],
-  ["איך מציגים רעיון שאפשר לבדוק?", "How do we present a testable idea?"],
+  ["מהי הנדסה תוך־תאית?", "What is intracellular engineering?", "ما هي الهندسة داخل الخلية؟"],
+  ["איך תא מייצר חלבון?", "How does a cell make a protein?", "كيف تُنتج الخلية البروتين؟"],
+  ["איך חלבון עוזר לנו לראות שינוי?", "How can a protein help us see a change?", "كيف يساعدنا البروتين على رؤية التغيير؟"],
+  ["מתי תא משתמש בגן?", "When does a cell use a gene?", "متى تستعمل الخلية الجين؟"],
+  ["מתי נרצה לקבל התראה?", "When would we want an alert?", "متى نريد أن نتلقّى إنذارًا؟"],
+  ["מה המספרים באמת אומרים?", "What do the numbers really mean?", "ماذا تقول الأعداد فعلًا؟"],
+  ["על מה אפשר לסמוך?", "What can we trust?", "على ماذا يمكن أن نعتمد؟"],
+  ["איך מציגים רעיון שאפשר לבדוק?", "How do we present a testable idea?", "كيف نعرض فكرة يمكن فحصها؟"],
 ];
 
-export default function Study({ english = false }) {
+export default function Study({ english = false, language: selectedLanguage }) {
+  const language = selectedLanguage || (english ? "en" : "he");
+  const isEnglish = language === "en";
+  const isArabic = language === "ar";
   return (
-    <section className={styles.study} id="study" dir={english ? "ltr" : "rtl"}>
+    <section className={styles.study} id="study" dir={isEnglish ? "ltr" : "rtl"}>
       <div className={styles.inner}>
-        <h1>{english ? "Study center" : "מרכז הלמידה"}</h1>
-        <p className={styles.intro}>{english ? "Eight lessons in synthetic biology." : "שמונה שיעורים אינטראקטיביים בביולוגיה סינתטית."}</p>
+        <h1>{isArabic ? "مركز التعلّم" : isEnglish ? "Study center" : "מרכז הלמידה"}</h1>
+        <p className={styles.intro}>{isArabic ? "ثمانية دروس تفاعلية في علم الأحياء التركيبي." : isEnglish ? "Eight lessons in synthetic biology." : "שמונה שיעורים אינטראקטיביים בביולוגיה סינתטית."}</p>
         <ol className={styles.grid}>
-          {lessons.map(([hebrewTitle, englishTitle], index) => (
+          {lessons.map(([hebrewTitle, englishTitle, arabicTitle], index) => (
             <li key={hebrewTitle}>
-              <a className={styles.active} href={`/study/${index + 1}${english ? "?lang=en" : ""}`}>
+              <a className={styles.active} href={languageUrl(`/study/${index + 1}`, language)}>
                 <span className={styles.number} aria-hidden="true">{index + 1}</span>
-                <strong>{english ? englishTitle : hebrewTitle}</strong>
-                <span className={styles.action} aria-hidden="true">{english ? "→" : "←"}</span>
+                <strong>{isArabic ? arabicTitle : isEnglish ? englishTitle : hebrewTitle}</strong>
+                <span className={styles.action} aria-hidden="true">{isEnglish ? "→" : "←"}</span>
               </a>
             </li>
           ))}

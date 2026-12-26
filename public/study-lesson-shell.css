@@ -29,3 +29,85 @@ html[lang="he"] h2, html[lang="he"] h3, html[lang="he"] p,
 html[lang="he"] .site-lesson-bar, html[lang="he"] .site-lesson-links {
   font-family: Heebo, Arial, sans-serif !important;
 }
+
+/* The English opening uses separate columns so its image cannot cover text. */
+html[lang="en"] body[data-lesson="1"] .hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  align-items: stretch;
+}
+html[lang="en"] body[data-lesson="1"] .hero .wrap {
+  grid-column: 1;
+  grid-row: 1;
+  width: auto;
+  min-width: 0;
+  margin: 0;
+  padding: clamp(24px, 4vw, 56px);
+}
+html[lang="en"] body[data-lesson="1"] .hero .lead { width: 100%; min-width: 0; }
+html[lang="en"] body[data-lesson="1"] .hero .art {
+  grid-column: 2;
+  grid-row: 1;
+  position: relative;
+  inset: auto;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  z-index: 0;
+  mask-image: none;
+}
+html[lang="en"] body[data-lesson="1"] .hero .art img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+html[lang="en"] .site-lesson-bar, html[lang="en"] .site-lesson-links { direction: ltr; }
+html[lang="en"] button, html[lang="en"] summary, html[lang="en"] label { overflow-wrap: anywhere; }
+html[lang="en"] .top h1, html[lang="en"] .lead h1 { text-wrap: balance; }
+html[lang="en"] .lead h1 span { white-space: normal; }
+html[lang="en"] .split > *, html[lang="en"] .panel { min-width: 0; }
+html[lang="en"] .switch { max-width: 100%; flex-wrap: wrap; }
+@media (max-width: 780px) {
+  html[lang="en"] body[data-lesson="1"] .hero { grid-template-columns: minmax(0, 1fr); }
+  html[lang="en"] body[data-lesson="1"] .hero .art {
+    grid-column: 1;
+    grid-row: 2;
+    height: clamp(190px, 48vw, 320px);
+  }
+}
+@media (max-width: 555px) {
+  html[lang="en"] body[data-lesson="1"] > header > .row {
+    height: auto;
+    min-height: 85px;
+    padding-block: 16px;
+    flex-wrap: wrap;
+  }
+  html[lang="en"] body[data-lesson="1"] .tools {
+    width: 100%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+  html[lang="en"] body[data-lesson="1"] .progress {
+    position: static;
+    width: auto;
+    max-width: 100%;
+    flex: 1;
+    min-width: 140px;
+    display: grid;
+  }
+  html[lang="en"] body[data-lesson="1"] .progress b { white-space: normal; }
+  html[lang="en"] body[data-lesson="1"] .progress progress { width: 100%; }
+  html[lang="en"] body[data-lesson="1"] .split { grid-template-columns: minmax(0, 1fr); }
+  html[lang="en"] body[data-lesson="1"] nav button.row {
+    height: auto;
+    min-height: 85px;
+    grid-template-rows: 26px auto;
+    padding-block: 8px;
+  }
+}
+
+html[lang="ar"] .site-lesson-bar,
+html[lang="ar"] .site-lesson-links { font-family: Cairo, Arial, sans-serif; direction: rtl; }
