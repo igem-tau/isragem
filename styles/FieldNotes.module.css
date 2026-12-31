@@ -83,3 +83,6 @@
   .header { flex-wrap: wrap; }
   .header nav { gap: .5rem 1rem; }
 }
+
+.competitionVideo { padding: clamp(2rem, 5vw, 4rem) clamp(1.25rem, 5vw, 5rem) 0; }
+.competitionVideo > figure { margin-block: 0; }

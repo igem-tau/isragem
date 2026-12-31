@@ -1,4 +1,5 @@
 import { languageUrl } from "@/components/siteLanguage";
+import StudyVideoLibrary from "./StudyVideoLibrary";
 import styles from "./Study.module.css";
 
 export const lessons = [
@@ -32,6 +33,7 @@ export default function Study({ english = false, language: selectedLanguage }) {
             </li>
           ))}
         </ol>
+        <StudyVideoLibrary key={language} language={language} />
       </div>
     </section>
   );

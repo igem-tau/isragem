@@ -1,4 +1,4 @@
-﻿import Head from "next/head";
+import Head from "next/head";
 import LanguageSwitcher from "./LanguageSwitcher";
 import { languageUrl, siteCopy } from "./siteLanguage";
 import s from "@/styles/FieldNotes.module.css";
@@ -13,9 +13,10 @@ export default function FieldLayout({ english = true, language: selectedLanguage
       <Head>
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Heebo:wght@400;500;600;700;800;900&family=Cairo:wght@400;500;600;700;800;900&display=swap" />
         <link rel="stylesheet" href="/language-switcher.css" />
+        <link rel="stylesheet" href="/study-videos.css" />
       </Head>
       <header className={s.header}>
-        <a className={s.brand} href={home}><img src="/isragem-logo-transparent.png" alt="IsraGem" /></a>
+        <a className={s.brand} href={home}><img src="/isragem-logo-blue.png" alt="IsraGem" /></a>
         <nav aria-label={copy.navigation}>
           <a href={home + "#competition"}>{copy.competition}</a>
           <a href={study}>{copy.study}</a>
@@ -25,7 +26,7 @@ export default function FieldLayout({ english = true, language: selectedLanguage
       </header>
       {children}
       <footer className={s.footer}>
-        <a href={home}><img className={s.footerLogo} src="/isragem-logo-transparent.png" alt="IsraGem" /></a>
+        <a href={home}><img className={s.footerLogo} src="/isragem-logo-blue.png" alt="IsraGem" /></a>
         <a href="#main">{copy.top}</a>
       </footer>
     </div>
