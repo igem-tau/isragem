@@ -1,6 +1,7 @@
 import Head from "next/head";
 import FieldLayout from "@/components/FieldLayout";
 import PhotoCarousel from "@/components/PhotoCarousel";
+import CompetitionSchedule from "@/components/CompetitionSchedule";
 import { arabicHome } from "@/components/arabicHome";
 import { resolveLanguage, languageUrl } from "@/components/siteLanguage";
 import s from "@/styles/FieldNotes.module.css";
@@ -31,11 +32,7 @@ export default function FieldNotes({ language: selectedLanguage, hebrew = false 
           </div>
           <div className={s.specimen}><PhotoCarousel language={language} /></div>
         </section>
-        <section className={s.event} aria-label={language === "ar" ? "موعد المسابقة" : isHebrew ? "מועד התחרות" : "Competition date"}>
-          <span>{t("Competition day", "יום התחרות")}</span>
-          <time dateTime="2027-05-05">{t("5 May 2027", "5 במאי 2027")}</time>
-          <span>{t("For high school teams", "לתלמידי תיכון")}</span>
-        </section>
+        <CompetitionSchedule language={language} />
         <section className={s.process} id="competition">
           <h2>{t("How it works", "איך משתתפים?")}</h2>
           <ol>

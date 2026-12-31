@@ -18,7 +18,7 @@ export default function Navigation({
       </a>
       <div className={styles.links}>
         <Image
-          src='/isragem-logo-final.png'
+          src='/isragem-logo-v3.png'
           alt='ISRAGEM I'
           width={480}
           height={107}

@@ -22,8 +22,8 @@
 .header nav { display: flex; gap: clamp(.85rem, 4vw, 3.5rem); font-weight: 700; }
 .page a:focus-visible { outline: 3px solid currentColor; outline-offset: 5px; }
 .page a:hover { text-decoration: underline; text-underline-offset: .25em; }
-.hero { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); min-height: min(680px, 75vh); }
-.intro { align-self: center; padding: clamp(2.5rem, 6vw, 6rem) clamp(1.25rem, 5vw, 5rem); }
+.hero { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); min-height: min(560px, 65vh); }
+.intro { align-self: center; padding: clamp(1.75rem, 3vw, 3rem) clamp(1.25rem, 5vw, 5rem); }
 .page h1, .page h2 { font-family: "Bricolage Grotesque", Archivo, Arial, sans-serif; font-weight: 800; line-height: .96; letter-spacing: -.07em; }
 .page h1 { font-size: clamp(3.45rem, 6.6vw, 7.4rem); }
 .page h2 { font-size: clamp(2.9rem, 5vw, 5.8rem); }
@@ -31,8 +31,6 @@
 .button { display: inline-flex; gap: 2rem; align-items: center; background: var(--purple); color: var(--paper); padding: .9rem 1.15rem; font-weight: 700; }
 .specimen { display: flex; align-items: center; justify-content: center; min-width: 0; padding: clamp(.75rem, 1.5vw, 1.5rem); }
 
-.event { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .5rem 2rem; padding: 1.15rem clamp(1.25rem, 5vw, 5rem); background: var(--lime); font-weight: 700; }
-.event time { font-size: clamp(1.65rem, 3vw, 3rem); font-weight: 900; letter-spacing: -.05em; }
 .process { padding: clamp(3rem, 7vw, 7rem) clamp(1.25rem, 5vw, 5rem); display: grid; grid-template-columns: 1fr 1.1fr; gap: 2rem; }
 .process ol { padding-inline-start: 2rem; }
 .process li { border-top: 1px solid #9dbabc; padding: 1rem .35rem; }
@@ -55,8 +53,6 @@
   .hero, .process, .study { grid-template-columns: 1fr; }
   .specimen { padding-top: 0; }
   .study img { max-height: 340px; }
-  .event { justify-content: flex-start; }
-  .event span:last-child { flex-basis: 100%; }
 }
 @media (max-width: 420px) {
   .header nav { font-size: .84rem; }
@@ -86,3 +82,10 @@
 
 .competitionVideo { padding: clamp(2rem, 5vw, 4rem) clamp(1.25rem, 5vw, 5rem) 0; }
 .competitionVideo > figure { margin-block: 0; }
+
+@media (max-width: 1000px) {
+  .header { flex-wrap: wrap; }
+}
+@media (max-width: 600px) {
+  .footer { flex-wrap: wrap; justify-content: center; }
+}

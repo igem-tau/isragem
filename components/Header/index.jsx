@@ -9,7 +9,7 @@ export default function Header({ otherLanguagePath }) {
     <header className={styles.general}>
       <Link href={"#"}>
         <Image
-          src='/isragem-logo-final.png'
+          src='/isragem-logo-v3.png'
           alt='Israem logo'
           className={styles.logo}
           width={193}

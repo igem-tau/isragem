@@ -1,0 +1,21 @@
+button.site-back-to-top {
+  position: fixed;
+  inset-inline-end: max(18px, env(safe-area-inset-right));
+  bottom: max(18px, env(safe-area-inset-bottom));
+  z-index: 30;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid #ffffff50;
+  border-radius: 50%;
+  background: #14264d;
+  color: #fff;
+  box-shadow: 0 3px 12px #14264d30;
+  font: 600 24px/1 Arial, sans-serif;
+  cursor: pointer;
+}
+button.site-back-to-top[hidden] { display: none !important; }
+button.site-back-to-top:hover { background: #254578; color: #fff; }
+button.site-back-to-top:focus-visible { outline: 3px solid #7d91bb; outline-offset: 3px; }

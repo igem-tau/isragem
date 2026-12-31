@@ -1,0 +1,38 @@
+.countdown {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 20px 48px;
+  padding: 24px clamp(18px, 5vw, 64px);
+  background: #e3f3f2;
+  color: #14153d;
+}
+.countdown .title {
+  margin: 0;
+  font: inherit;
+  font-size: clamp(1.1rem, 2vw, 1.4rem);
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: normal;
+}
+.units { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(14px, 4vw, 40px); }
+.units > div { display: grid; justify-items: center; gap: 2px; }
+.value { direction: ltr; font-size: clamp(1.65rem, 4vw, 2.6rem); font-weight: 800; font-variant-numeric: tabular-nums; line-height: 1.2; min-width: 2ch; }
+.unit { font-size: .85rem; }
+.timeline {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  padding: 26px clamp(12px, 5vw, 64px);
+  background: #c6e67a;
+  color: #14153d;
+}
+.milestone { display: flex; flex-direction: column; align-items: center; gap: 8px; padding-inline: 12px; text-align: center; }
+.milestone + .milestone { border-inline-start: 1px solid #14153d40; }
+.milestone time { font-size: clamp(1rem, 2.75vw, 2.5rem); font-weight: 900; font-variant-numeric: tabular-nums; line-height: 1.3; white-space: nowrap; }
+.milestone span { font-size: clamp(.82rem, 1.5vw, 1.05rem); font-weight: 600; line-height: 1.55; }
+@media (max-width: 600px) {
+  .countdown { flex-direction: column; gap: 12px; padding-block: 22px; }
+  .timeline { padding-inline: 8px; padding-block: 22px; }
+  .milestone { padding-inline: 6px; gap: 6px; }
+}

@@ -20,7 +20,7 @@ export default function DesignPreview({ english }) {
       <Head><title>{t("ישראג׳ם | הצעת עיצוב", "IsraGem | Design proposal")}</title></Head>
       <header className={styles.header}>
         <div className={styles.wrap}>
-          <a href={t("/", "/?lang=en")}><img src="/isragem-logo-final.png" alt="IsraGem" /></a>
+          <a href={t("/", "/?lang=en")}><img src="/isragem-logo-v3.png" alt="IsraGem" /></a>
           <nav aria-label={t("ניווט ראשי", "Main navigation")}>
             <a href="#competition">{t("איך משתתפים", "How it works")}</a>
             <a href={study}>{t("מרכז הלמידה", "Study center")}</a>
@@ -65,7 +65,7 @@ export default function DesignPreview({ english }) {
       </main>
       <footer className={styles.footer}>
         <div className={styles.wrap}>
-          <img src="/isragem-logo-final.png" alt="IsraGem" />
+          <img src="/isragem-logo-v3.png" alt="IsraGem" />
           <a href={t("/", "/?lang=en")}>{t("חזרה לאתר הנוכחי", "Back to the current site")}</a>
         </div>
       </footer>
