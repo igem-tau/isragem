@@ -16,7 +16,7 @@ export default function FieldLayout({ english = true, language: selectedLanguage
         <link rel="stylesheet" href="/study-videos.css" />
       </Head>
       <header className={s.header}>
-        <a className={s.brand} href={home}><img src="/isragem-logo-blue.png" alt="IsraGem" /></a>
+        <a className={s.brand} href={home}><img src="/isragem-logo-blue-transparent.png" alt="IsraGem" /></a>
         <nav aria-label={copy.navigation}>
           <a href={home + "#competition"}>{copy.competition}</a>
           <a href={study}>{copy.study}</a>
@@ -26,7 +26,7 @@ export default function FieldLayout({ english = true, language: selectedLanguage
       </header>
       {children}
       <footer className={s.footer}>
-        <a href={home}><img className={s.footerLogo} src="/isragem-logo-blue.png" alt="IsraGem" /></a>
+        <a href={home}><img className={s.footerLogo} src="/isragem-logo-blue-transparent.png" alt="IsraGem" /></a>
         <a href="#main">{copy.top}</a>
       </footer>
     </div>

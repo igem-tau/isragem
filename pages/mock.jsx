@@ -1,9 +1,9 @@
-﻿import Head from "next/head";
+import Head from "next/head";
 import s from "@/styles/Mock.module.css";
 
 export function Brand() {
   return (
-    <img className={s.logo} src="/isragem-logo-transparent.png" alt="" />
+    <img className={s.logo} src="/isragem-logo-blue-transparent.png" alt="" />
   );
 }
 
