@@ -15,7 +15,7 @@ export default function Hero({
   return (
     <section className={styles.hero} id='home'>
       <Image
-        src='/isragem-logo-blue-transparent.png'
+        src='/isragem-logo-final.png'
         alt='ISRAGEM I'
         width={480}
         height={107}

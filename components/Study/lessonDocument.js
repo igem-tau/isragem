@@ -8,7 +8,7 @@ export function renderLessonDocument(html, number, count, selectedLanguage = "he
   const home = languageUrl("/field-notes", language);
   const study = languageUrl("/study", language);
   const page = `/study/${number}`;
-  const logo = '<img src="/isragem-logo-blue-transparent.png" alt="IsraGem">';
+  const logo = '<img src="/isragem-logo-final.png" alt="IsraGem">';
   const previous = number > 1 ? `<a href="${languageUrl(`/study/${number - 1}`, language)}">${copy.previous}</a>` : "";
   const next = number < count ? `<a href="${languageUrl(`/study/${number + 1}`, language)}">${copy.next}</a>` : "";
   const links = `<div class="site-lesson-links" role="navigation" aria-label="${copy.lessonNavigation}"><a href="${study}">${copy.all}</a>${previous}${next}</div>`;
