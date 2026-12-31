@@ -136,3 +136,7 @@ html[lang="ar"] .site-lesson-links { font-family: Cairo, Arial, sans-serif; dire
   html[lang="he"] body[data-lesson="1"] .progress b { white-space: normal; }
   html[lang="he"] body[data-lesson="1"] .progress progress { width: 100%; }
 }
+
+.site-lesson-bar [role="navigation"] { align-items: center; }
+.site-lesson-bar [role="navigation"] > a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; box-sizing: border-box; padding: .6rem 1.15rem; border-radius: 4px; background: #14264d; color: #fff; line-height: 1.4; text-align: center; }
+.site-lesson-bar [role="navigation"] > a:hover { background: #203c70; text-decoration: none; }

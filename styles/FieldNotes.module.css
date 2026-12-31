@@ -89,3 +89,6 @@
 @media (max-width: 600px) {
   .footer { flex-wrap: wrap; justify-content: center; }
 }
+
+.header .studyNav { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: .6rem 1.15rem; border-radius: 4px; background: #14264d; color: #fff; line-height: 1.4; text-align: center; }
+.header .studyNav:hover { background: #203c70; text-decoration: none; }

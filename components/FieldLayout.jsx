@@ -23,9 +23,9 @@ export default function FieldLayout({ english = true, language: selectedLanguage
         <a className={s.brand} href={home}><img src="/isragem-logo-v3.png" alt="IsraGem" /></a>
         <Sponsors language={language} />
         <nav aria-label={copy.navigation}>
-          <a href={home + "#competition"}>{copy.competition}</a>
-          <a href={study}>{copy.study}</a>
-          <a href={home + "#videos"}>{copy.videos}</a>
+
+          <a className={s.studyNav} href={study}>{copy.study}</a>
+
           <LanguageSwitcher language={language} />
         </nav>
       </header>
