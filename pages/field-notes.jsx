@@ -2,6 +2,7 @@ import Head from "next/head";
 import FieldLayout from "@/components/FieldLayout";
 import PhotoCarousel from "@/components/PhotoCarousel";
 import CompetitionSchedule from "@/components/CompetitionSchedule";
+import ParticipationSteps from "@/components/ParticipationSteps";
 import BiologyIntroduction from "@/components/BiologyIntroduction";
 import SyntheticBiologyExamples from "@/components/SyntheticBiologyExamples";
 import { arabicHome } from "@/components/arabicHome";
@@ -38,11 +39,8 @@ export default function FieldNotes({ language: selectedLanguage, hebrew = false 
         <BiologyIntroduction language={language} />
         <section className={s.process} id="competition">
           <h2>{t("How it works", "איך משתתפים?")}</h2>
-          <ol>
-            <li><h3>{t("Choose a problem", "בוחרים בעיה")}</h3><p>{t("Make a team of up to five students and research a question that matters to you.", "מרכיבים צוות של עד חמישה תלמידים וחוקרים בעיה שמעסיקה אתכם.")}</p></li>
-            <li><h3>{t("Make a two-minute film", "מצלמים סרטון")}</h3><p>{t("Explain the problem, how your solution would work and what you would test.", "מסבירים בשתי דקות מה הבעיה, איך הפתרון שלכם יעבוד ומה תרצו לבדוק.")}</p></li>
-            <li><h3>{t("Present at the final", "מציגים בגמר")}</h3><p>{t("Finalists get feedback from mentors and present their ideas to the judges.", "הצוותים שיעלו לגמר יקבלו משוב ממומחים ויציגו את הרעיונות שלהם בפני השופטים.")}</p></li>
-          </ol>
+          <ParticipationSteps language={language} />
+          <p className={s.participationContact}><span>{language === "he" ? "יצירת קשר" : language === "ar" ? "تواصلوا معنا" : "Contact"}</span><a href="mailto:igem.tau.official@gmail.com"><bdi>igem.tau.official@gmail.com</bdi></a></p>
         </section>
         <section className={s.videos} id="videos" aria-labelledby="videos-title">
           <h2 id="videos-title">{t("Example videos", "סרטוני דוגמה")}</h2>

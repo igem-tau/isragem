@@ -38,6 +38,6 @@
 
 header > .site-sponsors, [role="banner"] > .site-sponsors { flex-basis: auto; flex-shrink: 1; order: 0; padding-block: 0; gap: clamp(3px, 1.2vw, 20px); }
 header > .site-sponsors img, [role="banner"] > .site-sponsors img { width: clamp(24px, 7vw, 100px); height: clamp(24px, 4vw, 38px); }
-header > .site-sponsors, [role="banner"] > .site-sponsors { width: 100%; max-width: 360px; justify-self: center; gap: clamp(3px, 1vw, 16px); }
+header > .site-sponsors, [role="banner"] > .site-sponsors { width: 100%; max-width: 400px; justify-self: center; gap: clamp(3px, 1vw, 16px); }
 header > .site-sponsors a, [role="banner"] > .site-sponsors a { flex: 1 1 0; min-width: 0; }
-header > .site-sponsors img, [role="banner"] > .site-sponsors img { width: 100%; max-width: 100px; height: clamp(20px, 4vw, 38px); }
+header > .site-sponsors img, [role="banner"] > .site-sponsors img { width: 100%; max-width: 115px; height: clamp(24px, 4.6vw, 44px); }

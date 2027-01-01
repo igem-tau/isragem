@@ -156,3 +156,8 @@ html[lang="ar"] .site-lesson-links { font-family: Cairo, Arial, sans-serif; dire
 .site-lesson-bar[role="banner"] > a { width: 100%; min-width: 0; }
 .site-lesson-bar[role="banner"] > a img { width: 100%; max-width: 100%; }
 @media (max-width: 420px) { .site-lesson-bar[role="banner"] { column-gap: 6px; padding-inline: 6px; } .site-lesson-bar[role="banner"] [role="navigation"] > a { padding-inline: 5px; } }
+.site-lesson-bar[role="contentinfo"] { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); }
+.site-lesson-bar[role="contentinfo"] > :last-child { justify-self: end; }
+.site-footer-contact { display: flex; flex-direction: column; align-items: center; gap: .25rem; text-align: center; overflow-wrap: anywhere; }
+.site-footer-contact bdi { direction: ltr; }
+@media (max-width: 1000px) { .site-lesson-bar[role="contentinfo"] { grid-template-columns: minmax(0, 1fr); justify-items: center; } .site-lesson-bar[role="contentinfo"] > :last-child { justify-self: center; } }

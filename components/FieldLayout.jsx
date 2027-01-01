@@ -34,6 +34,7 @@ export default function FieldLayout({ english = true, language: selectedLanguage
       {children}
       <footer className={s.footer}>
         <a href={home}><img className={s.footerLogo} src="/isragem-logo-blue-transparent.png" alt="IsraGem" /></a>
+        <a className={s.footerContact} href="mailto:igem.tau.official@gmail.com"><span>{copy.contact}</span><bdi>igem.tau.official@gmail.com</bdi></a>
         <Sponsors language={language} />
       </footer>
       <BackToTop language={language} />

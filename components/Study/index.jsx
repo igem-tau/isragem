@@ -21,7 +21,6 @@ export default function Study({ english = false, language: selectedLanguage }) {
     <section className={styles.study} id="study" dir={isEnglish ? "ltr" : "rtl"}>
       <div className={styles.inner}>
         <h1>{isArabic ? "مركز التعلّم" : isEnglish ? "Study center" : "מרכז הלמידה"}</h1>
-        <p className={styles.intro}>{isArabic ? "ثمانية دروس تفاعلية في علم الأحياء التركيبي." : isEnglish ? "Eight lessons in synthetic biology." : "שמונה שיעורים אינטראקטיביים בביולוגיה סינתטית."}</p>
         <ol className={styles.grid}>
           {lessons.map(([hebrewTitle, englishTitle, arabicTitle], index) => (
             <li key={hebrewTitle}>
