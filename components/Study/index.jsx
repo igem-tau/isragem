@@ -34,6 +34,12 @@ export default function Study({ english = false, language: selectedLanguage }) {
           ))}
         </ol>
         <StudyVideoLibrary key={language} language={language} />
+        <div className={styles.moreContent}>
+          <a href="https://pop.education.gov.il/tchumey_daat/biologya/chativa-elyona/noseem-nilmadim/" target="_blank" rel="noopener noreferrer">
+            {isArabic ? "محتوى إضافي" : isEnglish ? "More content" : "לתכנים נוספים"}
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
       </div>
     </section>
   );

@@ -16,3 +16,7 @@
 @media (max-width: 520px) {
   .active { grid-template-columns: 2.2rem 1fr auto; gap: .65rem; }
 }
+
+.moreContent { margin-block-start: 2.5rem; padding-block-start: 1.5rem; border-top: 1px solid #9dbabc; }
+.moreContent a { display: inline-flex; align-items: center; gap: 1rem; min-height: 44px; padding: .75rem 1.2rem; border-radius: 4px; background: #14264d; color: #fff; font-weight: 700; }
+.moreContent a:hover { background: #203c70; }
