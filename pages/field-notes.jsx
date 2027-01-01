@@ -28,7 +28,7 @@ export default function FieldNotes({ language: selectedLanguage, hebrew = false 
           <div className={s.intro}>
             <h1 id="hero-title">{t("The IsraGem", "תחרות")}<br />{t("competition", "ישראג׳ם")}</h1>
             <p>{t("What problem would you tackle with synthetic biology? Bring a team, investigate a question, and propose a solution you can explain to a room of judges.", "איזו בעיה תרצו לפתור בעזרת ביולוגיה סינתטית? הרכיבו צוות, חקרו שאלה והציעו פתרון שתוכלו להציג בפני השופטים.")}</p>
-            <a className={s.button} href="https://docs.google.com/forms/d/e/1FAIpQLSd3K3Tlf4KDlyQbJ92xksZYCBwMkcN7lpHi73HDeCywKOEBQg/viewform?usp=preview">{t("Register a team ", "רישום צוות")}<span aria-hidden="true">↗</span></a>
+            <a className={s.button} href="https://docs.google.com/forms/d/e/1FAIpQLSd3K3Tlf4KDlyQbJ92xksZYCBwMkcN7lpHi73HDeCywKOEBQg/viewform?usp=preview" target="_blank" rel="noopener noreferrer">{t("Register a team ", "רישום צוות")}<span aria-hidden="true">↗</span></a>
           </div>
           <div className={s.specimen}><PhotoCarousel language={language} /></div>
         </section>
