@@ -1,7 +1,7 @@
-﻿export const languages = [
-  { code: "he", label: "עברית" },
-  { code: "en", label: "English" },
-  { code: "ar", label: "العربية" },
+export const languages = [
+  { code: "he", label: "עברית", shortLabel: "עב" },
+  { code: "en", label: "English", shortLabel: "en" },
+  { code: "ar", label: "العربية", shortLabel: "عر" },
 ];
 
 export function resolveLanguage(value, fallback = "en") {

@@ -140,3 +140,19 @@ html[lang="ar"] .site-lesson-links { font-family: Cairo, Arial, sans-serif; dire
 .site-lesson-bar [role="navigation"] { align-items: center; }
 .site-lesson-bar [role="navigation"] > a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; box-sizing: border-box; padding: .6rem 1.15rem; border-radius: 4px; background: #14264d; color: #fff; line-height: 1.4; text-align: center; }
 .site-lesson-bar [role="navigation"] > a:hover { background: #203c70; text-decoration: none; }
+
+.site-lesson-bar [role="navigation"] > .site-game-nav { background: linear-gradient(110deg, #187447 0%, #006e73 43%, #582377 100%); color: #fff; }
+.site-lesson-bar [role="navigation"] > .site-game-nav:hover { background: linear-gradient(110deg, #125e39 0%, #00595d 43%, #461b60 100%); }
+
+.site-lesson-bar [role="navigation"] { gap: .65rem; }
+
+.site-lesson-bar[role="banner"] { flex-wrap: nowrap; gap: clamp(4px, 1.3vw, 16px); padding-inline: clamp(8px, 2vw, 32px); }
+.site-lesson-bar[role="banner"] > a { min-width: 0; flex: 0 1 auto; }
+.site-lesson-bar[role="banner"] > a img { width: clamp(52px, 12vw, 175px); }
+.site-lesson-bar[role="banner"] [role="navigation"] { flex-wrap: nowrap; flex-shrink: 0; gap: clamp(4px, .8vw, 10px); font-size: clamp(10px, 1.4vw, 16px); }
+.site-lesson-bar[role="banner"] [role="navigation"] > a { padding-inline: clamp(5px, 1.2vw, 18px); min-height: 40px; white-space: nowrap; }
+@media (max-width: 600px) { .site-lesson-bar[role="banner"] { min-height: 66px; padding-block: 10px; } .site-lesson-bar[role="banner"] [role="navigation"] > a { min-height: 36px; padding-block: 7px; } }
+.site-lesson-bar[role="banner"] { display: grid; grid-template-columns: clamp(48px, 12vw, 175px) minmax(0, 1fr) max-content; column-gap: clamp(8px, 1.5vw, 24px); }
+.site-lesson-bar[role="banner"] > a { width: 100%; min-width: 0; }
+.site-lesson-bar[role="banner"] > a img { width: 100%; max-width: 100%; }
+@media (max-width: 420px) { .site-lesson-bar[role="banner"] { column-gap: 6px; padding-inline: 6px; } .site-lesson-bar[role="banner"] [role="navigation"] > a { padding-inline: 5px; } }

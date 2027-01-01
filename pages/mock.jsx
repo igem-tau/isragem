@@ -3,7 +3,7 @@ import s from "@/styles/Mock.module.css";
 
 export function Brand() {
   return (
-    <img className={s.logo} src="/isragem-logo-v3.png" alt="" />
+    <img className={s.logo} src="/isragem-logo-blue-transparent.png" alt="" />
   );
 }
 

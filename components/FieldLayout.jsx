@@ -10,6 +10,7 @@ export default function FieldLayout({ english = true, language: selectedLanguage
   const home = languageUrl("/field-notes", language);
   const study = languageUrl("/study", language);
   const copy = siteCopy[language];
+  const gameLabel = { he: "משחק", en: "Game", ar: "لعبة" }[language];
   return (
     <div className={s.page} lang={language} dir={language === "en" ? "ltr" : "rtl"}>
       <Head>
@@ -20,18 +21,19 @@ export default function FieldLayout({ english = true, language: selectedLanguage
         <link rel="stylesheet" href="/sponsors.css" />
       </Head>
       <header className={s.header}>
-        <a className={s.brand} href={home}><img src="/isragem-logo-v3.png" alt="IsraGem" /></a>
+        <a className={s.brand} href={home}><img src="/isragem-logo-blue-transparent.png" alt="IsraGem" /></a>
         <Sponsors language={language} />
         <nav aria-label={copy.navigation}>
 
           <a className={s.studyNav} href={study}>{copy.study}</a>
+          <a className={s.gameNav} href="https://wildtypeil.netlify.app/" target="_blank" rel="noopener noreferrer">{gameLabel}</a>
 
           <LanguageSwitcher language={language} />
         </nav>
       </header>
       {children}
       <footer className={s.footer}>
-        <a href={home}><img className={s.footerLogo} src="/isragem-logo-v3.png" alt="IsraGem" /></a>
+        <a href={home}><img className={s.footerLogo} src="/isragem-logo-blue-transparent.png" alt="IsraGem" /></a>
         <Sponsors language={language} />
       </footer>
       <BackToTop language={language} />
