@@ -93,8 +93,8 @@
 .header .studyNav { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: .6rem 1.15rem; border-radius: 4px; background: #14264d; color: #fff; line-height: 1.4; text-align: center; }
 .header .studyNav:hover { background: #203c70; text-decoration: none; }
 
-.header .gameNav { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: .6rem 1.15rem; border-radius: 4px; background: linear-gradient(110deg, #187447 0%, #006e73 43%, #582377 100%); color: #fff; line-height: 1.4; font-weight: 700; text-align: center; }
-.header .gameNav:hover { background: linear-gradient(110deg, #125e39 0%, #00595d 43%, #461b60 100%); text-decoration: none; }
+.header .gameNav { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: .6rem 1.15rem; border-radius: 4px; background: linear-gradient(110deg, #2479b8 0%, #1765a7 48%, #123d78 100%); color: #fff; line-height: 1.4; font-weight: 700; text-align: center; }
+.header .gameNav:hover { background: linear-gradient(110deg, #1d659c 0%, #12558f 48%, #0d305f 100%); text-decoration: none; }
 
 .header nav { gap: .65rem; }
 

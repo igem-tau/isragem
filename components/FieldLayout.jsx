@@ -15,7 +15,7 @@ export default function FieldLayout({ english = true, language: selectedLanguage
     <div className={s.page} lang={language} dir={language === "en" ? "ltr" : "rtl"}>
       <Head>
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Heebo:wght@400;500;600;700;800;900&family=Cairo:wght@400;500;600;700;800;900&display=swap" />
-        <link rel="stylesheet" href="/language-switcher.css" />
+        <link rel="stylesheet" href="/language-switcher.css?v=pillmenu1" />
         <link rel="stylesheet" href="/study-videos.css" />
         <link rel="stylesheet" href="/back-to-top.css" />
         <link rel="stylesheet" href="/sponsors.css" />
