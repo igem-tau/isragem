@@ -65,11 +65,11 @@ const competitionSteps = [
 const tutorialData = {
   tutorialVideos: [
     {
-      text: "Example video 1 from the ISRAGEM 2025 Competition",
+      text: "ORT Ebin - ISRAGEM 2025 Competition",
       src: "https://drive.google.com/file/d/1cnAvtam7dckdiPY54zfYnxF3brCiWAMy/preview",
     },
     {
-      text: "Example video 2 from the ISRAGEM 2025 Competition",
+      text: "Umm al-Fahm - ISRAGEM 2025 Competition",
       src: "https://drive.google.com/file/d/1LVEdWSlsXRD9S20gqd7tsAKwu7Eww8bH/preview",
     },
   ],
