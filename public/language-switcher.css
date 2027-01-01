@@ -1,7 +1,7 @@
 .site-language-menu { position: relative; flex: none; margin: 0; color: #14264d; font: 600 13px/1.3 Arial, sans-serif; }
-.site-language-menu > summary { display: flex; align-items: center; justify-content: center; gap: 9px; box-sizing: border-box; min-height: 32px; min-width: 56px; padding: 6px 10px; border: 1px solid #b7d5e4; border-radius: 100px; background: #f7fbff; box-shadow: 0 1px 2px #14264d08; cursor: pointer; list-style: none; }
+.site-language-menu > summary { display: flex; align-items: center; justify-content: center; gap: 9px; box-sizing: border-box; min-height: 32px; min-width: 56px; padding: 6px 10px; border: 1px solid #b7d5e4; border-radius: 100px; background: #e3f3f2; box-shadow: 0 1px 2px #14264d08; cursor: pointer; list-style: none; }
 .site-language-menu > summary::-webkit-details-marker { display: none; }
-.site-language-menu > summary:hover, .site-language-menu[open] > summary { border-color: #2479b8; background: #edf6fd; }
+.site-language-menu > summary:hover, .site-language-menu[open] > summary { border-color: #2479b8; background: #e3f3f2; }
 .site-language-chevron { display: block; width: 5px; height: 5px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg) translateY(-2px); }
 .site-language-menu[open] .site-language-chevron { transform: rotate(225deg) translate(-1px, -1px); }
 .site-language-popover { position: absolute; inset-block-start: calc(100% + 9px); inset-inline-end: 0; z-index: 100; min-width: 138px; padding: 5px; border: 1px solid #dbe6ed; border-radius: 12px; background: #fff; box-shadow: 0 10px 30px #14264d1c; }
